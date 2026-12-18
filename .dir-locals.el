@@ -9,4 +9,5 @@
   (org-static-blog-index-length . 1)
   (org-static-blog-page-header . "  <meta name=\"author\" content=\"Matthew Bauer\">
   <meta name=\"viewport\" content=\"initial-scale=1,width=device-width,minimum-scale=1\">
-  <link rel=\"stylesheet\" href=\"../style.css\">")))
+  <link rel=\"stylesheet\" href=\"../style.css\">")
+  (org-static-blog-enable-og-tags . t)))

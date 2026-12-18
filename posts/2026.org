@@ -1,0 +1,58 @@
+#+TITLE: Optimism in 2026
+#+AUTHOR: Matthew Bauer <mjbauer95@gmail.com>
+#+DATE: <2026-12-18 Fri>
+#+DESCRIPTION: Thinking about what’s improved in the last 20 years
+
+In many ways, it has become easy to be a pessimistic American in 2026.
+AI-risks appear very real. The planet is still warming. Inequality
+keeps rising. And, we are led by a president who is at best
+indifferent to these problems, and at worst is actively cheering them
+on.
+
+But, I’ve also been thinking about how once something gets better, we
+so quickly forget about it. Some of the things that were so concerning
+when I was growing up are no longer a big deal. So, using 2006 as a
+reference point, here are some reasons to be optimistic:
+
+- teen births continued to decline, falling to record lows[fn:1]
+- incarceration fell[fn:2] and violent crime continued to decline[fn:3]
+- home internet and cell plans became faster at better prices[fn:4]
+- cigarette smoking continued to decline[fn:5]
+- consumer technology became cheaper and more interoperable (LED
+  TVs[fn:6], LED lightbulbs, USB-C[fn:7], chip and contactless cards)
+- digital navigation made visiting new places easier (turn-by-turn;
+  real-time road closure, traffic, and transit updates)
+- energy became cleaner and more renewable[fn:8] while the air became
+  cleaner[fn:9]
+
+[fn:1] The birth rate for teens 15–19 went from 41.1 per 1,000 in 2006
+to 11.7 in 2025, a record low and down 72% ([[https://data.cdc.gov/d/rg8a-czmp][CDC]], [[https://www.cdc.gov/nchs/pressroom/releases/20260409.html][NCHS]]).
+
+[fn:2] At the end of 2006 there were 501 sentenced prisoners per
+100,000 U.S. residents. At the end of 2023 it was 360, down 28% ([[https://bjs.ojp.gov/library/publications/prisoners-2006][BJS
+Prisoners in 2006]] and [[https://bjs.ojp.gov/library/publications/prisoners-2023-statistical-tables][Prisoners in 2023]]).
+
+[fn:3] The FBI’s violent crime rate went from 477.3 per 100,000 in
+2006 to 327.6 in 2025, down 31% ([[https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads][FBI Crime in the United States, 2025]],
+Table 1).
+
+[fn:4] BLS’s price index for wireless phone service fell 29% from 2006
+to 2026 ([[https://data.bls.gov/timeseries/CUUR0000SEED03][BLS CPI series CUUR0000SEED03]]).
+
+[fn:5] 20.8% of U.S. adults smoked cigarettes in 2006. In 2024 it was
+9.9% ([[https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5644a2.htm][CDC Cigarette Smoking Among Adults — United States, 2006]] and
+[[https://www.cdc.gov/nchs/data/hestat/hestat115.htm][NCHS Health E-Stat 115]]).
+
+[fn:6] BLS’s price index for televisions fell 96% from 2006 to 2026
+([[https://data.bls.gov/timeseries/CUUR0000SERA01][BLS CPI series CUUR0000SERA01]]).
+
+[fn:7] Apple, the long holdout, finally switched the iPhone to USB-C
+in 2023, so the same connector now works for virtually all new
+electronic devices ([[https://www.apple.com/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/][Apple]]).
+
+[fn:8] Wind and utility-scale solar made a record 17% of U.S.
+electricity in 2025, up from less than 1% in 2005 ([[https://www.eia.gov/todayinenergy/detail.php?id=67367][EIA]]).
+
+[fn:9] Annual average fine particle (PM2.5) pollution fell 45% from
+2000 to 2025, and sulfur dioxide fell about 90% ([[https://www.epa.gov/air-trends/air-quality-national-summary][EPA, Air Quality —
+National Summary]]).
